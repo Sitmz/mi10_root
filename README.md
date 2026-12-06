@@ -1,4 +1,4 @@
-# DirtyFrag (CVE-2026-43284)
+# DirtyFrag (CVE-2026-43284) 
 
 DirtyFrag is a hardened fork of [diabl0w/DFRoot](https://github.com/diabl0w/DFRoot). It exploits
 CVE-2026-43284 (DirtyFrag), a kernel page cache write primitive, to load a kernel module without an
